@@ -19,10 +19,7 @@ You can find my publications on [🔗 Google Scholar Profile](https://scholar.go
 **Wave-based imaging problems**
 * Zetao Fei and Josselin Garnier. “Passive imaging with ambient noise under wave speed mismatch: Mathematical analysis and wave speed estimation”. In: Inverse Problems (2026). url: http://iopscience.iop.org/article/10.1088/1361-6420/aebcac
 * Zetao Fei and Josselin Garnier. Elastic Wave Imaging via Kirchhoff Migration: Resolution Analysis and Inclusion Identification. 2026. arXiv: 2611.09137. url: https://arxiv.org/abs/2611.09137
-* Ongoing Project: Learning-Based Correction of Kirchhoff Migration for Elastic Inverse Scattering.
-* Ongoing Project: Synthetic Aperture Imaging for Elastic Inverse Scattering.
-* Ongoing Project: On the medium noise for ultrasound imaging.
-* Ongoing Project: Defect detection using acoustic waves in a waveguide.
+* I have several ongoing projects related to this topic.
 
 
 **Bio-imaging**
